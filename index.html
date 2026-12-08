@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Vinevine</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">오늘의 일정</p>
+          <h1>안녕하세요 👋</h1>
+        </div>
+        <button class="icon-button" aria-label="알림">
+          <span class="notification-dot"></span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        </button>
+      </header>
+
+      <section class="hero-card">
+        <div>
+          <p class="hero-label">이번 주 목표</p>
+          <h2>목표 달성까지<br /><strong>아주 조금 남았어요!</strong></h2>
+        </div>
+        <div class="progress-ring" aria-label="진행률 72퍼센트"><span>72%</span></div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <h2>빠른 작업</h2>
+          <button class="text-button">전체 보기</button>
+        </div>
+        <div class="quick-grid">
+          <button class="quick-card"><span class="quick-icon purple">✦</span><span>새 기록</span></button>
+          <button class="quick-card"><span class="quick-icon green">✓</span><span>할 일</span></button>
+          <button class="quick-card"><span class="quick-icon orange">↗</span><span>성장</span></button>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading">
+          <h2>최근 활동</h2>
+        </div>
+        <div class="activity-list">
+          <article class="activity-item"><div class="activity-icon">1</div><div><h3>일일 기록 완료</h3><p>오늘 · 오전 9:30</p></div><span class="status">완료</span></article>
+          <article class="activity-item"><div class="activity-icon blue">2</div><div><h3>새 목표 등록</h3><p>어제 · 오후 6:15</p></div><span class="status muted">진행중</span></article>
+          <article class="activity-item"><div class="activity-icon pink">3</div><div><h3>주간 리포트</h3><p>12월 7일 · 오전 11:20</p></div><span class="status">완료</span></article>
+        </div>
+      </section>
+
+      <nav class="bottom-nav" aria-label="메인 메뉴">
+        <button class="nav-item active"><span>⌂</span><small>홈</small></button>
+        <button class="nav-item"><span>▦</span><small>탐색</small></button>
+        <button class="nav-item"><span>◉</span><small>활동</small></button>
+        <button class="nav-item"><span>○</span><small>내 정보</small></button>
+      </nav>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
